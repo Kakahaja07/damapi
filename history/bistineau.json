@@ -8,11 +8,11 @@
     "dataSource": "https://www.lakelevels.info/"
   },
   "statistics": {
-    "recordCount": 736,
-    "averageLevel": 138.34955163043486,
+    "recordCount": 737,
+    "averageLevel": 138.3423609226595,
     "highestLevel": 143.01,
-    "lowestLevel": 133.08,
-    "lastUpdated": "11/28/2026"
+    "lowestLevel": 133.05,
+    "lastUpdated": "11/29/2026"
   },
   "readings": {
     "11/2/2024": {
@@ -3694,6 +3694,11 @@
       "currentLevel": 133.08,
       "difference": -7.92,
       "timestamp": "11/28/2026 5:00"
+    },
+    "11/29/2026": {
+      "currentLevel": 133.05,
+      "difference": -7.95,
+      "timestamp": "11/29/2026 5:00"
     }
   }
 }
